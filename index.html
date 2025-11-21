@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airline Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-nav">
+        <div class="rewards">WELCOME!</div>
+    </div>
+
+    <div class="main-nav">
+        <div class="logo">Airline System</div>
+        <div class="nav-icons">
+            <span style="font-size: 20px; cursor: pointer;">🔔</span>
+            <span style="font-size: 20px; cursor: pointer;">🔍</span>
+            <span style="font-size: 20px; cursor: pointer;">🌐</span>
+            <button onclick="location.href='login.html'">Login</button>
+            <button>☰ Menu</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="booking-section">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h1>Book with us</h1>
+                <div class="top-tabs">
+                    <a href="#">Check in</a>
+                    <a href="#">Trips</a>
+                    <a href="#">Flight status</a>
+                </div>
+            </div>
+
+            <div class="tabs">
+                <a href="flight.html" class="view-flights-btn">View Today's Flights</a>
+                <button class="tab">📦 Packages</button>
+                <button class="tab">🚢 Cruises</button>
+            </div>
+
+            <div class="booking-options">
+                <button class="active">Round trip</button>
+                <button>One way</button>
+                <button>Multi-city</button>
+            </div>
+
+            <div class="input-row">
+                <div>
+                    <input type="text" class="input-field" placeholder="From" id="from">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="nearby1">
+                    </div>
+                </div>
+                <button class="swap-btn">⇄</button>
+                <div>
+                    <input type="text" class="input-field" placeholder="To" id="to">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="nearby2">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <input type="text" class="input-field" placeholder="📅 Dates" style="width: 100%;">
+            </div>
+
+            <div class="form-group">
+                <input type="text" class="input-field" placeholder="👤 Passengers - 1 Adult" style="width: 100%;">
+            </div>
+
+            <div class="checkbox-row">
+                <div class="checkbox-group">
+                    <input type="checkbox" id="flexible">
+                    <label for="flexible">Flexible dates</label>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="points">
+                    <label for="points">Use points</label>
+                </div>
+            </div>
+
+            <a href="#" class="search-options">All search options ▲</a>
+        </div>
+
+        <div class="promo-card">
+            <img src="airplane.jpeg" alt="airplane" class="promo-image">
+            <div class="promo-text">season for 20% off*</div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Airline System</h3>
+                <p>Your trusted partner for safe and comfortable travel.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Book Flights</a></li>
+                    <li><a href="#">Flight Status</a></li>
+                    <li><a href="#">Manage Booking</a></li>
+                    <li><a href="#">Customer Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: support@airline.com</p>
+                <p>Phone: +91 98765 43210</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 Airline System — All Rights Reserved
+        </div>
+    </footer>
+    <script src="scripts.js"></script>
+
+</body>
+</html>
